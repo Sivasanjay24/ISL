@@ -52,4 +52,4 @@ python prediction.py   # 3. run detection
 - [Mobile/web deployment]
 
 ## Author
-Randy – [LinkedIn link]
+Sivasanjay – https://www.linkedin.com/in/sivasanjay-s
