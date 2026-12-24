@@ -26,7 +26,7 @@ Real-time Indian Sign Language (ISL) hand sign recognition using hand landmarks 
 ## Setup
 ```bash
 git clone https://github.com/Sivasanjay24/ISL.git
-cd Indian-Sign-Language-Detection
+cd ISL
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
