@@ -1,4 +1,5 @@
 # Indian Sign Language Detection
+[Visit Example](https://example.com "Hover text here")
 
 Real-time Indian Sign Language (ISL) hand sign recognition using hand landmarks and a neural network. The detected sign is shown as text in [Hindi / Tamil / Telugu / Kannada / Malayalam].
 
@@ -13,7 +14,7 @@ Real-time Indian Sign Language (ISL) hand sign recognition using hand landmarks 
 - [PyTorch] for the model
 - [MediaPipe] for hand landmarks
 - [OpenCV] for webcam capture
-- [Streamlit, if you deployed it]
+- [Streamlit] for deployment
 
 ## Project Structure
 | File | Purpose |
