@@ -1,4 +1,4 @@
-#[Indian Sign Language Detection](https://indiansignlanguageprj.streamlit.app"Hover text here")
+<h1><a href="https://indiansignlanguageprj.streamlit.app">Indian Sign Language Detection</a></h1>
 
 Real-time Indian Sign Language (ISL) hand sign recognition using hand landmarks and a neural network. The detected sign is shown as text in [Hindi / Tamil / Telugu / Kannada / Malayalam].
 
